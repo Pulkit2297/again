@@ -1,0 +1,41 @@
+{
+  "dataset_id": "world_bank_population",
+  "version": "v2025.1",
+  "endpoint": "https://api.worldbank.org/v2/country",
+  "source_category": "government_api",
+  "reliability_weight": 0.94,
+  "data": {
+    "records": {
+      "india_population_2023": 1428627663,
+      "china_population_2023": 1425671352,
+      "united_states_population_2023": 339996563,
+      "indonesia_population_2023": 277534122,
+      "pakistan_population_2023": 240485658,
+      "nigeria_population_2023": 223804632,
+      "brazil_population_2023": 216422446,
+      "bangladesh_population_2023": 172954319,
+      "russia_population_2023": 144444359,
+      "mexico_population_2023": 128455567,
+      "japan_population_2023": 123294513,
+      "ethiopia_population_2023": 126527060,
+      "philippines_population_2023": 117337368,
+      "egypt_population_2023": 112716598,
+      "vietnam_population_2023": 98858950,
+      "democratic_republic_of_the_congo_population_2023": 102262808,
+      "turkey_population_2023": 85816199,
+      "iran_population_2023": 89172767,
+      "germany_population_2023": 83294633,
+      "thailand_population_2023": 71801279,
+      "united_kingdom_population_2023": 67736802,
+      "france_population_2023": 64756584,
+      "italy_population_2023": 58870763,
+      "south_africa_population_2023": 60414495,
+      "canada_population_2023": 40097761,
+      "australia_population_2023": 26638544,
+      "argentina_population_2023": 45773884,
+      "spain_population_2023": 48373336,
+      "saudi_arabia_population_2023": 36947025,
+      "south_korea_population_2023": 51784059
+    }
+  }
+}

@@ -1,0 +1,15 @@
+node_modules
+dist
+coverage
+.env
+.env.local
+*.log
+.turbo
+artifacts
+cache
+typechain-types
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+__pycache__
+*.pyc

@@ -1,0 +1,31 @@
+{
+  "dataset_id": "unesco_education",
+  "version": "v2024.1",
+  "endpoint": "https://api.unesco.org/education",
+  "source_category": "open_data_portal",
+  "reliability_weight": 0.88,
+  "data": {
+    "records": {
+      "india_literacy_rate_percent_2022": 77.7,
+      "china_literacy_rate_percent_2022": 97.3,
+      "united_states_literacy_rate_percent_2022": 99.0,
+      "brazil_literacy_rate_percent_2022": 94.7,
+      "nigeria_literacy_rate_percent_2022": 62.0,
+      "india_primary_enrollment_percent_2022": 98.3,
+      "india_secondary_enrollment_percent_2022": 79.6,
+      "india_tertiary_enrollment_percent_2022": 32.1,
+      "united_states_tertiary_enrollment_percent_2022": 88.2,
+      "germany_tertiary_enrollment_percent_2022": 70.1,
+      "japan_tertiary_enrollment_percent_2022": 64.4,
+      "india_education_spending_percent_gdp_2022": 4.1,
+      "united_states_education_spending_percent_gdp_2022": 5.4,
+      "france_education_spending_percent_gdp_2022": 5.5,
+      "student_teacher_ratio_india_primary_2022": 24.0,
+      "student_teacher_ratio_united_states_primary_2022": 14.0,
+      "female_literacy_india_percent_2022": 70.3,
+      "male_literacy_india_percent_2022": 84.7,
+      "out_of_school_children_world_million_2022": 250,
+      "digital_skills_youth_percent_world_2022": 56.0
+    }
+  }
+}

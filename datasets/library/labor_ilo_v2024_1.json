@@ -1,0 +1,31 @@
+{
+  "dataset_id": "ilo_labor",
+  "version": "v2024.1",
+  "endpoint": "https://api.ilo.org/labor",
+  "source_category": "statistical_database",
+  "reliability_weight": 0.89,
+  "data": {
+    "records": {
+      "india_labor_force_participation_percent_2023": 56.2,
+      "united_states_labor_force_participation_percent_2023": 62.6,
+      "china_labor_force_participation_percent_2023": 67.1,
+      "brazil_labor_force_participation_percent_2023": 62.0,
+      "nigeria_labor_force_participation_percent_2023": 54.8,
+      "india_unemployment_percent_2023": 7.2,
+      "united_states_unemployment_percent_2023": 3.6,
+      "euro_area_unemployment_percent_2023": 6.5,
+      "south_africa_unemployment_percent_2023": 31.9,
+      "youth_unemployment_india_percent_2023": 23.2,
+      "youth_unemployment_spain_percent_2023": 27.8,
+      "female_labor_participation_india_percent_2023": 35.9,
+      "female_labor_participation_united_states_percent_2023": 57.3,
+      "informal_employment_india_percent_2023": 81.0,
+      "informal_employment_brazil_percent_2023": 39.0,
+      "average_weekly_hours_india_2023": 47.0,
+      "average_weekly_hours_united_states_2023": 34.2,
+      "minimum_wage_india_usd_per_hour_2023": 0.62,
+      "minimum_wage_united_states_usd_per_hour_2023": 7.25,
+      "occupational_injury_rate_world_per_100000_2023": 3300
+    }
+  }
+}

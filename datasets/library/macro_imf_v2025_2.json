@@ -1,0 +1,39 @@
+{
+  "dataset_id": "imf_macro_db",
+  "version": "v2025.2",
+  "endpoint": "https://api.imf.org/macro",
+  "source_category": "financial_data",
+  "reliability_weight": 0.91,
+  "data": {
+    "records": {
+      "united_states_gdp_usd_trillion_2023": 27.36,
+      "china_gdp_usd_trillion_2023": 17.66,
+      "germany_gdp_usd_trillion_2023": 4.46,
+      "japan_gdp_usd_trillion_2023": 4.21,
+      "india_gdp_usd_trillion_2023": 3.57,
+      "united_kingdom_gdp_usd_trillion_2023": 3.33,
+      "france_gdp_usd_trillion_2023": 3.05,
+      "italy_gdp_usd_trillion_2023": 2.19,
+      "brazil_gdp_usd_trillion_2023": 2.17,
+      "canada_gdp_usd_trillion_2023": 2.14,
+      "russia_gdp_usd_trillion_2023": 2.02,
+      "south_korea_gdp_usd_trillion_2023": 1.71,
+      "australia_gdp_usd_trillion_2023": 1.68,
+      "spain_gdp_usd_trillion_2023": 1.58,
+      "mexico_gdp_usd_trillion_2023": 1.81,
+      "indonesia_gdp_usd_trillion_2023": 1.39,
+      "turkey_gdp_usd_trillion_2023": 1.11,
+      "saudi_arabia_gdp_usd_trillion_2023": 1.07,
+      "netherlands_gdp_usd_trillion_2023": 1.01,
+      "switzerland_gdp_usd_trillion_2023": 0.89,
+      "inflation_world_percent_2023": 6.8,
+      "inflation_india_percent_2023": 5.4,
+      "inflation_united_states_percent_2023": 4.1,
+      "inflation_euro_area_percent_2023": 5.5,
+      "unemployment_united_states_percent_2023": 3.6,
+      "unemployment_india_percent_2023": 7.2,
+      "current_account_india_percent_gdp_2023": -1.2,
+      "current_account_germany_percent_gdp_2023": 5.9
+    }
+  }
+}

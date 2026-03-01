@@ -1,0 +1,11 @@
+{
+  "datasetId": "world_bank_population",
+  "version": "v2025.1",
+  "endpoint": "https://api.worldbank.org/v2/country",
+  "sourceCategory": "government_api",
+  "reliabilityWeight": 0.94,
+  "records": {
+    "india_population_2023": 1428627663,
+    "united_states_population_2023": 339996563
+  }
+}

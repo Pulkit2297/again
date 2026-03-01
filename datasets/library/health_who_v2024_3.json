@@ -1,0 +1,36 @@
+{
+  "dataset_id": "who_health_stats",
+  "version": "v2024.3",
+  "endpoint": "https://api.who.int/gho",
+  "source_category": "statistical_database",
+  "reliability_weight": 0.9,
+  "data": {
+    "records": {
+      "india_life_expectancy_2022": 67.2,
+      "united_states_life_expectancy_2022": 77.5,
+      "japan_life_expectancy_2022": 84.3,
+      "china_life_expectancy_2022": 78.2,
+      "germany_life_expectancy_2022": 81.1,
+      "france_life_expectancy_2022": 82.4,
+      "italy_life_expectancy_2022": 82.7,
+      "australia_life_expectancy_2022": 83.2,
+      "canada_life_expectancy_2022": 81.8,
+      "brazil_life_expectancy_2022": 75.5,
+      "nigeria_life_expectancy_2022": 54.5,
+      "south_africa_life_expectancy_2022": 62.3,
+      "infant_mortality_india_per_1000_2022": 26.0,
+      "infant_mortality_united_states_per_1000_2022": 5.4,
+      "infant_mortality_japan_per_1000_2022": 1.8,
+      "maternal_mortality_india_per_100000_2020": 103,
+      "maternal_mortality_nigeria_per_100000_2020": 1047,
+      "maternal_mortality_united_states_per_100000_2020": 21,
+      "physicians_india_per_10000_2022": 9.3,
+      "physicians_united_states_per_10000_2022": 26.1,
+      "nurses_india_per_10000_2022": 17.7,
+      "nurses_united_states_per_10000_2022": 111.4,
+      "immunization_dtp3_india_percent_2022": 93.0,
+      "immunization_dtp3_world_percent_2022": 84.0,
+      "obesity_united_states_percent_2022": 41.9
+    }
+  }
+}

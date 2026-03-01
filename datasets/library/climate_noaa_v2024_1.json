@@ -1,0 +1,31 @@
+{
+  "dataset_id": "noaa_climate",
+  "version": "v2024.1",
+  "endpoint": "https://api.noaa.gov/climate",
+  "source_category": "open_data_portal",
+  "reliability_weight": 0.89,
+  "data": {
+    "records": {
+      "global_temperature_anomaly_c_2023": 1.18,
+      "global_temperature_anomaly_c_2022": 0.95,
+      "global_temperature_anomaly_c_2021": 0.84,
+      "co2_ppm_2023": 419.3,
+      "co2_ppm_2022": 417.1,
+      "co2_ppm_2021": 414.7,
+      "sea_level_rise_mm_2023": 105.0,
+      "arctic_sea_ice_minimum_million_sq_km_2023": 4.23,
+      "arctic_sea_ice_minimum_million_sq_km_2022": 4.67,
+      "india_average_temperature_c_2023": 24.8,
+      "united_states_average_temperature_c_2023": 12.1,
+      "europe_average_temperature_c_2023": 10.9,
+      "global_ocean_heat_content_zj_2023": 32.0,
+      "global_ocean_heat_content_zj_2022": 25.0,
+      "rainfall_anomaly_india_percent_2023": -6.0,
+      "rainfall_anomaly_india_percent_2022": 8.0,
+      "extreme_heat_days_india_2023": 32,
+      "extreme_heat_days_united_states_2023": 28,
+      "wildfire_area_canada_million_hectares_2023": 18.5,
+      "hurricane_count_atlantic_2023": 20
+    }
+  }
+}

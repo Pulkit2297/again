@@ -1,0 +1,41 @@
+{
+  "dataset_id": "science_geography_reference",
+  "version": "v2025.1",
+  "endpoint": "https://data.un.org/reference",
+  "source_category": "knowledge_graph",
+  "reliability_weight": 0.96,
+  "data": {
+    "records": {
+      "earth_orbits_sun": true,
+      "jupiter_largest_planet": true,
+      "speed_of_light_km_s": 299792,
+      "water_boiling_point_celsius": 100,
+      "water_freezing_point_celsius": 0,
+      "earth_radius_km": 6371,
+      "earth_circumference_km": 40075,
+      "earth_mass_kg": 5.972e24,
+      "moon_orbits_earth": true,
+      "sun_is_star": true,
+      "milky_way_is_galaxy": true,
+      "gravity_m_s2": 9.80665,
+      "avogadro_constant": 6.022e23,
+      "planck_constant_js": 6.626e-34,
+      "boltzmann_constant_jk": 1.381e-23,
+      "earth_surface_water_percent": 71.0,
+      "largest_ocean": "pacific",
+      "largest_continent": "asia",
+      "smallest_continent": "australia",
+      "highest_mountain": "everest",
+      "longest_river": "nile",
+      "deepest_ocean_trench": "mariana",
+      "capital_india": "new_delhi",
+      "capital_united_states": "washington_dc",
+      "capital_japan": "tokyo",
+      "capital_france": "paris",
+      "capital_germany": "berlin",
+      "capital_australia": "canberra",
+      "capital_brazil": "brasilia",
+      "capital_canada": "ottawa"
+    }
+  }
+}

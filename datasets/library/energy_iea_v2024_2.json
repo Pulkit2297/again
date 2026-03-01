@@ -1,0 +1,31 @@
+{
+  "dataset_id": "iea_energy",
+  "version": "v2024.2",
+  "endpoint": "https://api.iea.org/energy",
+  "source_category": "statistical_database",
+  "reliability_weight": 0.9,
+  "data": {
+    "records": {
+      "global_electricity_demand_twh_2023": 29400,
+      "india_electricity_demand_twh_2023": 1900,
+      "united_states_electricity_demand_twh_2023": 4300,
+      "china_electricity_demand_twh_2023": 9200,
+      "global_renewable_share_percent_2023": 30.0,
+      "india_renewable_share_percent_2023": 23.0,
+      "united_states_renewable_share_percent_2023": 22.0,
+      "european_union_renewable_share_percent_2023": 44.0,
+      "global_solar_generation_twh_2023": 1650,
+      "global_wind_generation_twh_2023": 2300,
+      "coal_share_global_power_percent_2023": 35.0,
+      "gas_share_global_power_percent_2023": 23.0,
+      "hydro_share_global_power_percent_2023": 14.0,
+      "nuclear_share_global_power_percent_2023": 9.0,
+      "india_oil_consumption_mbd_2023": 5.4,
+      "united_states_oil_consumption_mbd_2023": 20.3,
+      "china_oil_consumption_mbd_2023": 16.4,
+      "global_coal_consumption_mt_2023": 8570,
+      "india_coal_consumption_mt_2023": 1225,
+      "global_ev_sales_million_2023": 14.0
+    }
+  }
+}

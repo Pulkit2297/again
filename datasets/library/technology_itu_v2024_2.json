@@ -1,0 +1,31 @@
+{
+  "dataset_id": "itu_technology",
+  "version": "v2024.2",
+  "endpoint": "https://api.itu.int/ict",
+  "source_category": "statistical_database",
+  "reliability_weight": 0.87,
+  "data": {
+    "records": {
+      "india_internet_users_percent_2023": 52.4,
+      "china_internet_users_percent_2023": 76.4,
+      "united_states_internet_users_percent_2023": 93.1,
+      "brazil_internet_users_percent_2023": 84.0,
+      "nigeria_internet_users_percent_2023": 45.5,
+      "india_mobile_subscriptions_per_100_2023": 83.2,
+      "united_states_mobile_subscriptions_per_100_2023": 109.8,
+      "south_korea_mobile_subscriptions_per_100_2023": 131.4,
+      "india_5g_coverage_percent_2023": 38.0,
+      "united_states_5g_coverage_percent_2023": 85.0,
+      "china_5g_coverage_percent_2023": 89.0,
+      "global_data_traffic_exabytes_month_2023": 160,
+      "india_fixed_broadband_per_100_2023": 2.5,
+      "united_states_fixed_broadband_per_100_2023": 36.8,
+      "japan_fixed_broadband_per_100_2023": 39.7,
+      "cloud_adoption_enterprises_percent_world_2023": 56.0,
+      "ai_adoption_enterprises_percent_world_2023": 34.0,
+      "cybersecurity_incidents_reported_world_2023": 345000,
+      "global_iot_connections_billion_2023": 16.6,
+      "global_semiconductor_revenue_billion_usd_2023": 526
+    }
+  }
+}

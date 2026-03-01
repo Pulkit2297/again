@@ -1,0 +1,12 @@
+{
+  "name": "decentralized-fact-verification-protocol",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["apps/frontend", "contracts"],
+  "scripts": {
+    "frontend:dev": "npm run dev -w frontend",
+    "frontend:build": "npm run build -w frontend",
+    "contracts:test": "npm run test -w contracts",
+    "contracts:node": "npm run node -w contracts"
+  }
+}

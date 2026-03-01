@@ -1,0 +1,31 @@
+{
+  "dataset_id": "fao_agriculture",
+  "version": "v2024.2",
+  "endpoint": "https://api.fao.org/agriculture",
+  "source_category": "open_data_portal",
+  "reliability_weight": 0.88,
+  "data": {
+    "records": {
+      "india_wheat_production_mt_2023": 112.7,
+      "china_wheat_production_mt_2023": 137.7,
+      "russia_wheat_production_mt_2023": 92.8,
+      "united_states_wheat_production_mt_2023": 49.3,
+      "india_rice_production_mt_2023": 136.0,
+      "china_rice_production_mt_2023": 208.5,
+      "indonesia_rice_production_mt_2023": 54.7,
+      "india_maize_production_mt_2023": 37.0,
+      "united_states_maize_production_mt_2023": 389.7,
+      "brazil_soybean_production_mt_2023": 154.6,
+      "united_states_soybean_production_mt_2023": 113.3,
+      "argentina_soybean_production_mt_2023": 48.2,
+      "global_fertilizer_use_million_tonnes_2023": 190.0,
+      "india_fertilizer_use_kg_per_hectare_2023": 167.0,
+      "united_states_fertilizer_use_kg_per_hectare_2023": 137.0,
+      "global_food_price_index_2023": 124.5,
+      "india_milk_production_mt_2023": 230.6,
+      "global_meat_production_mt_2023": 360.0,
+      "global_fish_production_mt_2023": 185.0,
+      "global_arable_land_million_hectares_2023": 1400
+    }
+  }
+}
